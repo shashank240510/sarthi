@@ -1,0 +1,8 @@
+streamlit>=1.32
+
+# Optional — only needed for the Gemini language layer. The app runs fine
+# without it and falls back to rule-written prose.
+google-generativeai>=0.7.0
+
+# Optional — for running the test suite:  pytest -q
+pytest>=8.0
